@@ -97,12 +97,13 @@ rättas i nästa metodikrelease.
 
 ## Så citerar du
 
-Datan är öppen under [CC BY 4.0](LICENSE.md). Använd den fritt och ange var
-den kommer ifrån.
+Datan är öppen under [CC BY 4.0](LICENSE.md). Ange källan som Vårdbetyg,
+https://vardbetyg.se, CC BY 4.0. På webben ska namnet eller adressen vara en
+länk där det rimligen går.
 
 En kort källrad, för en artikel eller ett diagram:
 
-> Källa: Vårdbetyg (vardbetyg.se), CC BY 4.0.
+> Källa: Vårdbetyg, https://vardbetyg.se, CC BY 4.0.
 
 Referensen till datasetet, för en rapport eller en uppsats:
 
@@ -145,8 +146,8 @@ kan inte köpas och påverkar aldrig betyget.
 
 Käll-datan tillhör sina respektive avsändare och lyder under deras villkor. Den
 här sammanställningen (urvalet, strukturen och de härledda Vårdbetygs-
-kolumnerna) är licensierad under **CC BY 4.0** (se [LICENSE](LICENSE.md)):
-använd gärna datan, ange "Vårdbetyg (vardbetyg.se)" som källa.
+kolumnerna) är licensierad under **CC BY 4.0** (se [LICENSE](LICENSE.md)).
+Ange källan som Vårdbetyg, https://vardbetyg.se, CC BY 4.0.
 
 Datan går också att ladda ner direkt från sajten:
 [vardbetyg.se/riket](https://vardbetyg.se/riket).
